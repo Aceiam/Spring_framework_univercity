@@ -1,6 +1,10 @@
-server:
-  port: 8081
-
 spring:
-  application:
-    name: crud-app-dev
+  datasource:
+    url: jdbc:postgresql://localhost:5432/springDb
+    username: postgres       # твій користувач
+    password: postgres           # твій пароль
+
+  jpa:
+    hibernate:
+      ddl-auto: update       # автоматичне створення таблиць
+    show-sql: true           # показує SQL у консолі
