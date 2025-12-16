@@ -9,7 +9,6 @@ import java.util.concurrent.atomic.AtomicLong;
 @RestController
 @RequestMapping("/users")
 public class UserController {
-
     private Map<Long, User> users = new HashMap<>();
     private AtomicLong counter = new AtomicLong();
 
